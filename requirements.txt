@@ -1,0 +1,8 @@
+streamlit
+cai-framework
+google-generativeai
+python-dotenv
+asyncio
+aiohttp
+pandas
+plotly
